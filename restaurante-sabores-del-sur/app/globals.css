@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ember-950: #1a0805;
+  --color-ember-900: #451a03;
+  --color-wine-800: #6b1414;
+  --color-wine-900: #4a0e0e;
+  --color-amber-cream: #fdf6e9;
+  --color-gold: #c9a15a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-amber-cream);
+  color: #2a1810;
+}
+
+::selection {
+  background-color: #c9a15a;
+  color: #1a0805;
+}
+
+/* Custom scrollbar for a slightly premium feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fdf6e9;
+}
+::-webkit-scrollbar-thumb {
+  background: #7c2d12;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b1414;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.bg-noise {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.06) 1px, transparent 0);
+  background-size: 22px 22px;
+}
