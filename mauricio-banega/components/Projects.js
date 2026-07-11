@@ -1,15 +1,13 @@
 import Reveal from "@/components/Reveal";
 import MagneticLink from "@/components/MagneticLink";
 
-// NOTE: `demo` hrefs are placeholders ("#") — reemplazar por la URL de
-// Vercel de cada sitio una vez desplegado. `code` apunta al subdirectorio
-// correspondiente dentro del repo público Portafolio.
+// `code` apunta al subdirectorio correspondiente dentro del repo público Portafolio.
 const PROJECTS = [
   {
     name: "Ferretería El Tornillo",
     desc: "Catálogo de productos filtrable con cotizador flotante que arma un pedido y lo envía por WhatsApp.",
     tags: ["Next.js", "Cotizador", "WhatsApp"],
-    demo: "#",
+    demo: "https://ferreteria-el-tornillo.vercel.app",
     code: "https://github.com/mauriciobanega811/Portafolio/tree/main/ferreteria-el-tornillo",
     accent: "#f5a623",
     span: "md:col-span-7",
@@ -18,7 +16,7 @@ const PROJECTS = [
     name: "Spa Armonía",
     desc: "Turnero de citas con calendario, franjas horarias con disponibilidad simulada y confirmación instantánea.",
     tags: ["Next.js", "Turnero", "Calendario"],
-    demo: "#",
+    demo: "https://spa-armonia.vercel.app",
     code: "https://github.com/mauriciobanega811/Portafolio/tree/main/spa-armonia",
     accent: "#34d399",
     span: "md:col-span-5",
@@ -27,7 +25,7 @@ const PROJECTS = [
     name: "Salón Bella Vita",
     desc: "Reserva de turnos con selección de estilista, cada una con su propia disponibilidad horaria.",
     tags: ["Next.js", "Turnero", "Multi-staff"],
-    demo: "#",
+    demo: "https://salon-bella-vita.vercel.app",
     code: "https://github.com/mauriciobanega811/Portafolio/tree/main/salon-bella-vita",
     accent: "#fb7185",
     span: "md:col-span-5",
@@ -36,7 +34,7 @@ const PROJECTS = [
     name: "Restaurante Sabores del Sur",
     desc: "Reserva de mesas con control de cupo simulado y código de confirmación único por reserva.",
     tags: ["Next.js", "Reservas", "Menú digital"],
-    demo: "#",
+    demo: "https://restaurante-sabores-del-sur.vercel.app",
     code: "https://github.com/mauriciobanega811/Portafolio/tree/main/restaurante-sabores-del-sur",
     accent: "#f43f5e",
     span: "md:col-span-7",
@@ -45,7 +43,7 @@ const PROJECTS = [
     name: "Gimnasio PowerFit",
     desc: "Agenda semanal de clases filtrable por día y disciplina, con reserva de clase de prueba y cupos en tiempo real.",
     tags: ["Next.js", "Agenda", "Reservas"],
-    demo: "#",
+    demo: "https://gimnasio-powerfit.vercel.app",
     code: "https://github.com/mauriciobanega811/Portafolio/tree/main/gimnasio-powerfit",
     accent: "#a3e635",
     span: "md:col-span-12",
@@ -87,11 +85,10 @@ function ProjectCard({ project }) {
         </ul>
 
         <div className="flex items-center gap-6 font-mono text-xs uppercase tracking-widest2">
-          {/* demo href is a placeholder until each site has a live Vercel URL */}
           <MagneticLink
             href={project.demo}
-            target={project.demo !== "#" ? "_blank" : undefined}
-            rel={project.demo !== "#" ? "noopener noreferrer" : undefined}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-ink transition-colors duration-300 hover:text-accent"
           >
             Ver demo →
