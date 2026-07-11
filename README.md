@@ -1,14 +1,17 @@
-# Portafolio — 5 sitios web
+# Portafolio
 
-Cinco proyectos Next.js 14 (App Router) + Tailwind CSS, cada uno independiente y listo para desplegar en Vercel. Todos en español (Argentina), sin base de datos (las reservas/cotizaciones se simulan en el navegador con `localStorage`), sin fotos externas (todo resuelto con gradientes/íconos para evitar dependencias rotas).
+Seis proyectos Next.js 14 (App Router) + Tailwind CSS, cada uno independiente y listo para desplegar en Vercel. Cinco son demos de sitios para distintos rubros (para mostrarle a clientes); el sexto es el portafolio personal de Mauricio Banega que las muestra todas.
 
-| Carpeta | Rubro | Función particular |
+| Carpeta | Qué es | Función particular |
 |---|---|---|
-| `ferreteria-el-tornillo` | Ferretería | Catálogo filtrable + cotizador flotante (carrito → envío por WhatsApp) |
-| `spa-armonia` | Spa | Turnero: servicio → fecha → horario disponible → confirmación |
-| `salon-bella-vita` | Peluquería / salón de belleza | Turnero con selección de estilista y disponibilidad propia por profesional |
-| `restaurante-sabores-del-sur` | Restaurante | Reserva de mesa con cupo simulado y código de confirmación |
-| `gimnasio-powerfit` | Gimnasio | Horario semanal de clases filtrable + reserva de clase de prueba con cupos |
+| `ferreteria-el-tornillo` | Demo — Ferretería | Catálogo filtrable + cotizador flotante (carrito → envío por WhatsApp) |
+| `spa-armonia` | Demo — Spa | Turnero: servicio → fecha → horario disponible → confirmación |
+| `salon-bella-vita` | Demo — Peluquería / salón de belleza | Turnero con selección de estilista y disponibilidad propia por profesional |
+| `restaurante-sabores-del-sur` | Demo — Restaurante | Reserva de mesa con cupo simulado y código de confirmación |
+| `gimnasio-powerfit` | Demo — Gimnasio | Horario semanal de clases filtrable + reserva de clase de prueba con cupos |
+| `mauricio-banega` | Portafolio personal | Landing con escena 3D (react-three-fiber), cursor a medida y showcase de los 5 sitios de arriba |
+
+Los cinco primeros: todos en español (Argentina), sin base de datos (las reservas/cotizaciones se simulan en el navegador con `localStorage`), sin fotos externas (todo resuelto con gradientes/íconos para evitar dependencias rotas).
 
 ## Correr un sitio en local
 
@@ -38,3 +41,5 @@ Todos los sitios usan datos de ejemplo (dirección "Mendoza, Argentina" genéric
 - Dirección y mapa
 - Precios, servicios/productos e imágenes reales (hoy son placeholders visuales, no fotos)
 - Redes sociales (links son `href="#"` o genéricos)
+
+En `mauricio-banega/components/Projects.js`, los links "Ver demo" de los 5 proyectos apuntan a `#` — reemplazar por la URL real de Vercel de cada demo una vez desplegada.
