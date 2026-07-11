@@ -36,7 +36,7 @@ export default function Contacto() {
               </span>
               <div>
                 <p className="font-heading text-lg text-white">Teléfono</p>
-                <p className="text-neutral-400">+54 9 261 000-0000</p>
+                <p className="text-neutral-400">+54 9 11 3440-1599</p>
               </div>
             </div>
 

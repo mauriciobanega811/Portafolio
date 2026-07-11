@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 const WHATSAPP_HREF =
-  "https://wa.me/5492610000000?text=" +
+  "https://wa.me/5491134401599?text=" +
   encodeURIComponent("Hola Bella Vita! Quisiera hacer una consulta.");
 
 export default function Contacto() {
@@ -36,7 +36,7 @@ export default function Contacto() {
               Calle Colón 800, Mendoza, Argentina
             </InfoCard>
             <InfoCard icon={Phone} title="Teléfono">
-              +54 9 261 000-0000
+              +54 9 11 3440-1599
             </InfoCard>
             <InfoCard icon={Mail} title="Email">
               hola@bellavita.com.ar

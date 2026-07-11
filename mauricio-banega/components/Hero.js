@@ -43,7 +43,7 @@ export default function Hero() {
               </span>
             </MagneticLink>
             <MagneticLink
-              href="https://wa.me/5492610000000"
+              href="https://wa.me/5491134401599"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 font-mono text-sm uppercase tracking-widest2 text-accent"

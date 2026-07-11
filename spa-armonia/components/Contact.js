@@ -1,7 +1,7 @@
 import { MapPin, Phone, Mail, Clock, Instagram, MessageCircle } from "lucide-react";
 
 const WHATSAPP_URL =
-  "https://wa.me/5492610000000?text=" +
+  "https://wa.me/5491134401599?text=" +
   encodeURIComponent("Hola! Quisiera consultar por un turno en Spa Armonía.");
 
 export default function Contact() {
@@ -36,7 +36,7 @@ export default function Contact() {
               </span>
               <div>
                 <p className="font-medium text-emerald-900">Teléfono</p>
-                <p className="text-sm text-emerald-900/60 mt-0.5">+54 9 261 000-0000</p>
+                <p className="text-sm text-emerald-900/60 mt-0.5">+54 9 11 3440-1599</p>
               </div>
             </div>
 

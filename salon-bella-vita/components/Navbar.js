@@ -12,7 +12,7 @@ const LINKS = [
 ];
 
 const WHATSAPP_HREF =
-  "https://wa.me/5492610000000?text=" +
+  "https://wa.me/5491134401599?text=" +
   encodeURIComponent("Hola Bella Vita! Quisiera consultar por un turno.");
 
 export default function Navbar() {

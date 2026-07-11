@@ -43,7 +43,7 @@ export default function Contact() {
                 <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-slate-900">
                   Teléfono
                 </h3>
-                <p className="mt-1 text-slate-600">(261) 000-0000</p>
+                <p className="mt-1 text-slate-600">(11) 3440-1599</p>
               </div>
             </div>
 

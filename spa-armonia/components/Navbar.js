@@ -12,7 +12,7 @@ const links = [
 ];
 
 const WHATSAPP_URL =
-  "https://wa.me/5492610000000?text=" +
+  "https://wa.me/5491134401599?text=" +
   encodeURIComponent("Hola! Quisiera consultar por un turno en Spa Armonía.");
 
 export default function Navbar() {

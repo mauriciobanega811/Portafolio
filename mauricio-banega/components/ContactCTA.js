@@ -31,7 +31,7 @@ export default function ContactCTA() {
             </span>
           </MagneticLink>
           <MagneticLink
-            href="https://wa.me/5492610000000"
+            href="https://wa.me/5491134401599"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 font-display text-2xl text-ink transition-colors duration-300 hover:text-accent md:text-3xl"

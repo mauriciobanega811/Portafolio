@@ -15,7 +15,7 @@ export default function Footer() {
             hola@mavestech.com.ar
           </a>
           <a
-            href="https://wa.me/5492610000000"
+            href="https://wa.me/5491134401599"
             target="_blank"
             rel="noopener noreferrer"
             data-cursor-hover

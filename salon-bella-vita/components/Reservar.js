@@ -154,7 +154,7 @@ export default function Reservar() {
   }
 
   const whatsappConfirmHref = confirmedTurno
-    ? `https://wa.me/5492610000000?text=${encodeURIComponent(
+    ? `https://wa.me/5491134401599?text=${encodeURIComponent(
         `Hola! Quiero confirmar mi turno de ${confirmedTurno.serviceName} con ${confirmedTurno.stylistName} el ${confirmedTurno.dateLabel} a las ${confirmedTurno.time}hs. Mi nombre es ${confirmedTurno.name}.`
       )}`
     : "#";

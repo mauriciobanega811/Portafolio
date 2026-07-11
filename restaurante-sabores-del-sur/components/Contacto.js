@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 const WHATSAPP_URL =
-  "https://wa.me/5492610000000?text=" +
+  "https://wa.me/5491134401599?text=" +
   encodeURIComponent("Hola! Quisiera hacer una consulta sobre Sabores del Sur.");
 
 export default function Contacto() {
@@ -36,7 +36,7 @@ export default function Contacto() {
               title="Dirección"
               value="Av. Belgrano 1500, Mendoza, Argentina"
             />
-            <InfoRow icon={Phone} title="Teléfono" value="+54 9 261 000-0000" />
+            <InfoRow icon={Phone} title="Teléfono" value="+54 9 11 3440-1599" />
             <InfoRow
               icon={Mail}
               title="Email"
