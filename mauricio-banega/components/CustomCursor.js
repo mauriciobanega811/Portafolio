@@ -34,12 +34,22 @@ export default function CustomCursor() {
       setHovering(Boolean(target));
     };
 
+    // Canvas elements never fire native DOM hover for content drawn inside
+    // them (e.g. a raycast-hovered building in the "La Cuadra" 3D scene), so
+    // that scene dispatches this custom event on pointer over/out instead
+    // of relying on CSS/DOM :hover.
+    const handleCursorHoverEvent = (e) => {
+      setHovering(Boolean(e.detail && e.detail.hovering));
+    };
+
     window.addEventListener("mousemove", handleMove, { passive: true });
     window.addEventListener("mouseover", handleOver, { passive: true });
+    window.addEventListener("cursor:hover", handleCursorHoverEvent);
 
     return () => {
       window.removeEventListener("mousemove", handleMove);
       window.removeEventListener("mouseover", handleOver);
+      window.removeEventListener("cursor:hover", handleCursorHoverEvent);
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
